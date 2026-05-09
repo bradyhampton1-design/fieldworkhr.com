@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Fieldwork HR</title>
+  <meta name="description" content="Get in touch with Fieldwork HR. We respond within one business day.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .success-msg {
+      display: none;
+      background: rgba(46,204,113,0.1);
+      border: 1px solid var(--green);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+      color: var(--navy);
+      font-weight: 600;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-main">Fieldwork<span class="logo-accent">HR</span></span>
+      <span class="logo-sub">fieldworkhr.com</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Get Started</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-content container">
+    <h1>Get in Touch</h1>
+    <p>Tell us what you're working on and we'll get back to you within one business day.</p>
+  </div>
+</div>
+
+<!-- ── CONTACT SECTION ── -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div class="contact-info">
+        <h2>We'd Love to Hear From You</h2>
+        <p>Whether you have a specific project, a quick question, or you're not sure which service fits — just reach out. No pressure, no pitch.</p>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:bradyhampton@fieldworkhr.com">bradyhampton@fieldworkhr.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h4>Response Time</h4>
+            <p>Within one business day</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <h4>Serving</h4>
+            <p>Small businesses nationwide — all services delivered remotely</p>
+          </div>
+        </div>
+
+        <div class="response-note">
+          <strong>What happens next:</strong> You'll hear from Brady directly — not an automated system or a sales rep. We'll ask a few clarifying questions, confirm what you need, and get to work.
+        </div>
+
+        <div style="margin-top: 32px;">
+          <p style="font-size: 0.88rem; font-weight: 600; color: var(--text-dark); margin-bottom: 14px;">Also find us here:</p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="https://linkedin.com" target="_blank" class="btn btn-green-outline" style="padding: 8px 18px; font-size: 0.85rem;">LinkedIn</a>
+            <a href="https://youtube.com" target="_blank" class="btn btn-green-outline" style="padding: 8px 18px; font-size: 0.85rem;">YouTube</a>
+            <a href="https://amazon.com" target="_blank" class="btn btn-green-outline" style="padding: 8px 18px; font-size: 0.85rem;">Our Books</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-box">
+        <h3>Send Us a Message</h3>
+        <p>Fill out the form below and we'll be in touch shortly.</p>
+
+        <!--
+          SETUP INSTRUCTIONS:
+          1. Go to https://formspree.io and create a free account
+          2. Create a new form and copy your form ID (looks like: xpzgkwrb)
+          3. Replace YOUR_FORM_ID below with your actual ID
+          4. Free tier: 50 submissions/month — plenty to start
+        -->
+        <form id="contactForm" action="https://formspree.io/f/xnjwoqez" method="POST">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required placeholder="Jane">
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="jane@yourbusiness.com">
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company / Business Name</label>
+            <input type="text" id="company" name="company" placeholder="Smith Plumbing LLC">
+          </div>
+
+          <div class="form-group">
+            <label for="service">What are you interested in? *</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service...</option>
+              <option value="recruiting">Recruiting &amp; Placement</option>
+              <option value="handbook">Employee Handbook</option>
+              <option value="job-descriptions">Job Descriptions</option>
+              <option value="resume">Resume Writing</option>
+              <option value="hr-documents">Other HR Documents</option>
+              <option value="ai-consulting">AI Consulting</option>
+              <option value="talent-consulting">Talent Acquisition Consulting</option>
+              <option value="multiple">Multiple Services</option>
+              <option value="not-sure">Not Sure Yet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Tell us more *</label>
+            <textarea id="message" name="message" required placeholder="Briefly describe what you're working on, what you need, or any questions you have..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+          <p class="form-note">We respond within one business day. Your information is never shared or sold.</p>
+
+          <div class="success-msg" id="successMsg">
+            ✓ Message sent! We'll be in touch within one business day.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Common Questions</div>
+      <h2>Before You Reach Out</h2>
+    </div>
+    <div style="max-width: 720px; margin: 0 auto;">
+
+      <div style="margin-bottom: 32px;">
+        <h3 style="margin-bottom: 8px;">Do I need to sign a retainer or long-term contract?</h3>
+        <p>No. Recruiting is contingency-based — you pay only when you hire. All document services are flat-fee, one-time projects. The monthly AI retainer is the only recurring service, and you can cancel anytime.</p>
+      </div>
+
+      <div style="margin-bottom: 32px;">
+        <h3 style="margin-bottom: 8px;">How fast can you turn around a document?</h3>
+        <p>Most documents — job descriptions, offer letters, onboarding packets — are delivered within 48 hours. Employee handbooks typically take 3–5 business days depending on the level of customization.</p>
+      </div>
+
+      <div style="margin-bottom: 32px;">
+        <h3 style="margin-bottom: 8px;">What kinds of roles do you recruit for?</h3>
+        <p>We primarily work with small businesses hiring their first or early employees across a wide range of industries. Office and administrative roles, operations, customer service, skilled trades, and entry-to-mid-level professional positions are our core focus.</p>
+      </div>
+
+      <div style="margin-bottom: 32px;">
+        <h3 style="margin-bottom: 8px;">I don't know much about AI. Can you still help me?</h3>
+        <p>That's exactly who the AI Readiness Assessment is built for. You don't need any prior AI knowledge — we meet you where you are, explain what's relevant to your specific business, and build from there.</p>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom: 8px;">Do you work with businesses outside your local area?</h3>
+        <p>Yes — all services are delivered remotely. We work with small business owners across the country. Recruiting engagements include sourcing candidates in your target location regardless of where you're based.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <span class="logo-main">Fieldwork<span class="logo-accent">HR</span></span>
+        <span class="logo-sub">fieldworkhr.com</span>
+      </div>
+      <p>Practical HR services and AI consulting for small business owners who want to build great teams without the overhead.</p>
+      <a href="mailto:bradyhampton@fieldworkhr.com" class="footer-email">bradyhampton@fieldworkhr.com</a>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#recruiting">Recruiting &amp; Placement</a></li>
+        <li><a href="services.html#documents">HR Documents</a></li>
+        <li><a href="services.html#ai">AI Consulting</a></li>
+        <li><a href="services.html#talent">Talent Acquisition</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://amazon.com" target="_blank">Our Books</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="mailto:bradyhampton@fieldworkhr.com">Email Us</a></li>
+        <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+        <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Fieldwork HR. All rights reserved.</p>
+    <p>Built with purpose by <a href="about.html">Christopher Brady Hampton</a></p>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+  // Show success message after form submit (works with Formspree)
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e) {
+    // Formspree handles submission — show success after redirect
+    // For AJAX submission (optional enhancement):
+    e.preventDefault();
+    const data = new FormData(form);
+    fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    }).then(res => {
+      if (res.ok) {
+        form.reset();
+        document.getElementById('successMsg').style.display = 'block';
+        form.querySelector('button[type=submit]').style.display = 'none';
+      } else {
+        alert('Something went wrong. Please email us directly at bradyhampton@fieldworkhr.com');
+      }
+    }).catch(() => {
+      alert('Something went wrong. Please email us directly at bradyhampton@fieldworkhr.com');
+    });
+  });
+</script>
+</body>
+</html>
